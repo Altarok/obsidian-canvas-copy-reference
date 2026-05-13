@@ -1,2 +1,4 @@
 # obsidian-canvas-copy-reference
-Add canvas fnctions
+Add canvas function
+
+- copy reference to selected node
